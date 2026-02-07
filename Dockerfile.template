@@ -1,3 +1,6 @@
+# This is a template file, not a real Dockerfile.
+# It is processed by apply-templates.sh to generate actual Dockerfiles.
+# See the update.sh documentation for details.
 FROM alpine:{{ .alpine.version }}
 
 {{ if env.version == "devel" then ( -}}
